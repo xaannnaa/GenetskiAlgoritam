@@ -1,0 +1,36 @@
+Fitness: 1000
+
+Mikroekonomija I | Marko Simeunović | Grupa 1 | A1 | Utorak | 13:30-15:00
+Ekonomija i razvoj | Marko Simeunović | Grupa 1 | A1 | Četvrtak | 09:45-11:15
+Primijenjena matematika | Luka Laković | Grupa 1 | A1 | Ponedjeljak | 13:30-15:00
+Uvod u programiranje | Stevan Čakić | Grupa 1 | A2 | Četvrtak | 11:45-13:15
+Makroekonomija I | Marko Simeunović | Grupa 1 | AS | Petak | 13:30-15:00
+Kvantitativni metodi odlučivanja | Luka Laković | Grupa 2 | A1 | Ponedjeljak | 08:00-09:30
+Preduzetništvo i inovacije | Milica Vukotić | Grupa 2 | A2 | Utorak | 11:45-13:15
+Poslovni informacioni sistemi i tehnologije | Ivan Jovović | Grupa 2 | A2 | Utorak | 09:45-11:15
+Strani jezik | Milica Vukotić | Grupa 2 | A2 | Srijeda | 08:00-09:30
+Praktična psihofilozofija | Maja Drakić-Grgur | Grupa 2 | A1 | Ponedjeljak | 09:45-11:15
+Informacione tehnologije | Ivan Jovović | Grupa 3 | A1 | Srijeda | 13:30-15:00
+Finansijska tržišta | Marko Simeunović | Grupa 3 | A1 | Petak | 09:45-11:15
+Baze podataka | Marija Orlandić | Grupa 3 | AS | Petak | 08:00-09:30
+JAVA | Stevan Čakić | Grupa 3 | A1 | Utorak | 11:45-13:15
+Matematika | Luka Laković | Grupa 3 | A1 | Četvrtak | 08:00-09:30
+Institucije Evropske unije | Ivana Katnić | Grupa 4 | A2 | Četvrtak | 08:00-09:30
+Geografski informacioni sistemi | Ivan Jovović | Grupa 4 | A1 | Četvrtak | 11:45-13:15
+Međunarodni marketing | Milica Vukotić | Grupa 4 | AS | Petak | 11:45-13:15
+Upravljanje projektima | Dejan Babić | Grupa 4 | A2 | Petak | 09:45-11:15
+Analiza i dizajn informacionih sistema | Marija Orlandić | Grupa 4 | AS | Četvrtak | 09:45-11:15
+Statistika i ekonometrija | Nela Milošević | Grupa 5 | AS | Petak | 09:45-11:15
+Programiranje i algoritmi | Stevan Čakić | Grupa 5 | PS | Četvrtak | 09:45-11:15
+Geopolitika i biznis | Ivana Katnić | Grupa 5 | PS | Četvrtak | 11:45-13:15
+Upravljanje informacionim tehnologijama | Dejan Babić | Grupa 5 | A2 | Ponedjeljak | 11:45-13:15
+Web dizajn | Stevan Čakić | Grupa 5 | PS | Petak | 11:45-13:15
+Savremene tehnologije | Ivan Jovović | Grupa 5 | A2 | Utorak | 08:00-09:30
+Javne finansije i razvoj | Marko Simeunović | Grupa 6 | AS | Utorak | 09:45-11:15
+Računovodstvo I | Milica Vukotić | Grupa 6 | AS | Srijeda | 11:45-13:15
+Ekonomske ideje: istorija i razvoj | Ivana Katnić | Grupa 6 | A2 | Četvrtak | 13:30-15:00
+Preduzetnički menadžment | Milica Vukotić | Grupa 6 | PS | Ponedjeljak | 11:45-13:15
+Strukture podataka i algoritmi | Stevan Čakić | Grupa 6 | PS | Utorak | 08:00-09:30
+Informacioni sistemi za podršku odlučivanju | Dejan Babić | Grupa 6 | PS | Ponedjeljak | 09:45-11:15
+Kompjuterske mreže | Marija Orlandić | Grupa 3 | A1 | Srijeda | 11:45-13:15
+Projekat za korisnika | Tomo Popović | Grupa 4 | A2 | Ponedjeljak | 08:00-09:30
